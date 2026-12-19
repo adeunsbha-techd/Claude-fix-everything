@@ -1,0 +1,25 @@
+# OS / Editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local / private state (do not commit personal session logs)
+HANDOFF.md
+.claude/settings.local.json
+.claude/cache/
+*.local.md
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Build / package outputs
+dist/
+*.zip
+__pycache__/
+*.pyc

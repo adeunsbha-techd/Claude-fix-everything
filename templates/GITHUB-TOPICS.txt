@@ -1,0 +1,11 @@
+Suggested GitHub Repository Name:
+claude-fix-kit
+
+Suggested Short Description (for GitHub About box):
+Lean CLAUDE.md, 11 on-demand Skills, 8 slash commands, anti-hallucination & anti-loop fixes, and real token-saving scripts for Claude Code.
+
+Suggested GitHub Topics (paste in repository settings):
+claude, claude-code, claude-md, claude-skills, ai-coding, token-optimization, prompt-engineering, developer-tools, llm, anti-hallucination, coding-agent, workflow-automation
+
+Suggested First Release Title:
+v1.0.0 — Full Claude Fix & Token-Saver Kit
